@@ -1,0 +1,70 @@
+/* Turbo Circuit — page chrome: dark frame, crisp HUD, road stays the star. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #10141a;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#wrap { position: relative; width: 960px; max-width: 96vw; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
+#hud { position: absolute; inset: 0; pointer-events: none; }
+#hud-lap, #hud-pos, #hud-speed, #hud-time {
+  position: absolute;
+  background: rgba(10, 14, 20, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+#hud-lap { top: 12px; left: 12px; font-size: 20px; }
+#hud-pos { top: 12px; left: 50%; transform: translateX(-50%); font-size: 26px; color: #ffd23f; }
+#hud-speed { top: 12px; right: 12px; font-size: 20px; }
+#hud-time { bottom: 12px; left: 12px; font-size: 15px; font-weight: 600; }
+#minimap {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  background: rgba(10, 14, 20, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+}
+#hud-msg {
+  position: absolute;
+  top: 38%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 54px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.45), 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+#hud-sub {
+  position: absolute;
+  top: calc(38% + 72px);
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.7;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+#help {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  color: #9aa7b5;
+}

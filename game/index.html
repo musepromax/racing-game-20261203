@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Circuit — a tiny top-down racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hud">
+    <div id="hud-lap">LAP 1/3</div>
+    <div id="hud-pos">4th</div>
+    <div id="hud-speed">0 km/h</div>
+    <div id="hud-time">0:00.0</div>
+    <canvas id="minimap" width="170" height="105"></canvas>
+  </div>
+  <div id="hud-msg">TURBO CIRCUIT</div>
+  <div id="hud-sub"></div>
+  <div id="help">Arrows / WASD — drive &nbsp;·&nbsp; mouse steers, hold click to accelerate &nbsp;·&nbsp; R — restart &nbsp;·&nbsp; 3 laps, 4 cars, fastest wins</div>
+</div>
+<script src="track.js"></script>
+<script src="cars.js"></script>
+<script src="race.js"></script>
+</body>
+</html>
